@@ -40,4 +40,4 @@ Edit `app/Config/database.php.install`, change the details for your database con
 
 # Other and important
 
-Change permitions to app/tmp folder and subfolders including files to 777 ( Enable Read , Write and Execute )
+Change permitions to app/tmp folder and subfolders including files so tht phkondo are enable to Read and Write.
