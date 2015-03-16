@@ -1,9 +1,13 @@
 ##Pre-requisites
 
 To install pHKondo, a web server is required, Apache with “`mod_rewrite` or similar” and must have PHP 5.3 (or better) and MySQL 5.1 (or better) installed.
+
 If you are unsure whether your server meets these requirements, please check with your host or webmaster before proceeding with the installation.
+
 You will need one MySQL database with (`utf8_general_ci` collation) , a valid user, password and hostname handy during installation.
+
 MySQL user must have FULL privileges on the database. If you are unsure whether you have these details or if the user has sufficient permissions, please consult your host or database admin before proceeding.
+
 
 # Manual install
 Upload the content to your server, Extract the archive.
