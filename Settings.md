@@ -32,7 +32,7 @@ list of time zones supported http://php.net/manual/en/timezones.php
 
 pHKondo has many fields that are “Dates” , configure 'dateFormat' and 'dateFormatSimple' to change the data format for pHKondo. 
 
-`Configure::write('dateFormat', 'd-m-Y H:i:s'); `
+`Configure::write('dateFormat', 'd-m-Y H:i:s');`
 `Configure::write('dateFormatSimple', 'd-m-Y');` 
 
 more about date format http://php.net/manual/en/function.date.php
@@ -41,9 +41,17 @@ more about date format http://php.net/manual/en/function.date.php
 
 pHKondo has a maintenance mode, just set. 
 
-`Configure::write('maintenance.start', '10-04-2015 19:20'); change '10-04-2015 19:20' to the start date `
-`Configure::write('maintenance.duration', '2'); and '2' with duration in hours `
-`Configure::write('Maintenance.offline_destroy_session', true); true or false , with true - Offline will destroy user sessions` 
+`Configure::write('maintenance.start', '10-04-2015 19:20');`
+
+ change '10-04-2015 19:20' to the start date
+
+`Configure::write('maintenance.duration', '2'); `
+
+and '2' with duration in hours
+
+`Configure::write('Maintenance.offline_destroy_session', true);`
+
+true or false , with true - Offline will destroy user sessions
 
 When your server reaches 10-04-2015 19:20 the pHKondo app will go to Maintenance mode for 2 hours and automatically logout all users. 
 This is useful when you are updating your pHKondo. 
