@@ -32,3 +32,5 @@ Create a new MySQL database (`utf8_general_ci` collation), and run these two SQL
 app/Config/Schema/phkondo.sql
 
 app/Config/Schema/phkondodata.sql
+
+For database data translation edit app/Config/Schema/phkondodata.sql before install
