@@ -29,14 +29,15 @@ To create a po file for the first time for your language you should copy the ent
 
 Example → create Spanish this way: 
 
-copy /app/Locale/eng/ contents to /app/Locale/spa/ .
-copy /app/Plugin/<pluginame>/Locale/eng/ contents to /app/Plugin/<pluginame>/Locale/spa/ .
+copy /app/Locale/eng/ contents to /app/Locale/spa/.
+
+copy /app/Plugin/<pluginame>/Locale/eng/ contents to /app/Plugin/<pluginame>/Locale/spa/.
 
 Edit ..LC_MESSAGES/*.po files,
  
 translating only msgstr fields to your language
 
-msgid “July” , msgid stays the same .
+msgid “July” , msgid stays the same.
 msgstr “Julio” , msgstr is traslation of msgid ( English ) to your language ( Spanish ).
  
 After translation please send us your translation so that we can include on next pHKondo versions.
