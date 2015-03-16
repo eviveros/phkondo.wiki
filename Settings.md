@@ -1,4 +1,4 @@
-# Database
+## Database
 
 edit app/Config/database.php file for database settings.
 
