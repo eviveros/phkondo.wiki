@@ -34,3 +34,10 @@ app/Config/Schema/phkondo.sql
 app/Config/Schema/phkondodata.sql
 
 For database data translation edit app/Config/Schema/phkondodata.sql before install
+
+Edit `app/Config/database.php.install`, change the details for your database connection and save as `database.php`
+
+
+# Other and important
+
+Change permitions to app/tmp folder and subfolders including files to 777 ( Enable Read , Write and Execute )
