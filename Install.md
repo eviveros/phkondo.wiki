@@ -28,5 +28,7 @@ git submodule update
 
 # Set Database
 Create a new MySQL database (`utf8_general_ci` collation), and run these two SQL dump files in given order:
+
 app/Config/Schema/phkondo.sql
+
 app/Config/Schema/phkondodata.sql
