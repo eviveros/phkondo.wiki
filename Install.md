@@ -16,7 +16,7 @@ Goto app/
 
 run: git submodule init, git submodule update
 
-or manualy install and configure the cakephp framework at lib/cakephp.
+or manualy install and configure the CakePHP 2.6 framework at lib/cakephp.
 
 more info about at [CakePHP ](cakephp.org)
 
