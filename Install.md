@@ -12,6 +12,17 @@ MySQL user must have FULL privileges on the database. If you are unsure whether 
 # Manual install
 Upload the content to your server, Extract the archive.
 
+Goto app/ 
+
+run: git submodule init, git submodule update
+
+or manualy install and configure the cakephp framework at lib/cakephp.
+
+more info about at [CakePHP ](cakephp.org)
+
+ 
+
+
 # Git install 
 ( pHKondo and submodule cakephp )
 
