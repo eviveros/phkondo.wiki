@@ -1,16 +1,16 @@
-### Database
+## Database
 
 edit app/Config/database.php file for database settings.
 
-# Email
+## Email
 
 edit app/Config/email.php file for email settings.
 
-# pHKondo settings
+## pHKondo settings
 
 Edit app/Config/bootstrap_phapp.php file for some settings like language, date format, site maintenance and other.
 
-# Language
+## Language
 
 Your default language is defined at
 Configure::write('Config.language', 'eng');
