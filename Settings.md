@@ -16,7 +16,7 @@ Your default language is defined at
 Configure::write('Config.language', 'eng');
 Use 'eng' for English , 'por' for Portuguese, 'deu' for german , 'spa' for german ….
 
-# Time Zone
+## Time Zone
 
 Your selected timezone is defined at
 Configure::write('Config.timezone', 'Europe/Lisbon'); settings for Europe/Lisbon.
@@ -24,14 +24,14 @@ This setting is used on dates and time fields and database records.
 If your server is set with a different time zone, you can use this setting to inform pHKondo to use your local timezone.
 list of time zones supported http://php.net/manual/en/timezones.php
 
-# Date Format
+## Date Format
 
 pHKondo has many fields that are “Dates” , configure 'dateFormat' and 'dateFormatSimple' to change the data format for pHKondo. 
 Configure::write('dateFormat', 'd-m-Y H:i:s'); 
 Configure::write('dateFormatSimple', 'd-m-Y'); 
 more about date format http://php.net/manual/en/function.date.php
 
-# Maintenance
+## Maintenance
 
 pHKondo has a maintenance mode, just set. 
 Configure::write('maintenance.start', '10-04-2015 19:20'); change '10-04-2015 19:20' to the start date 
