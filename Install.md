@@ -23,7 +23,7 @@ run:
 
 or manualy install and configure the CakePHP 2.6 framework at lib/cakephp.
 
-more info about at [CakePHP ](cakephp.org)
+more info about at [CakePHP ](http://cakephp.org)
 
  
 
