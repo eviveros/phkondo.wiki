@@ -14,7 +14,9 @@ Upload the content to your server, Extract the archive.
 
 Goto your pHKondo folder
 
-run: git submodule init, git submodule update
+run: 
+`git submodule init`
+`git submodule update`
 
 or manualy install and configure the CakePHP 2.6 framework at lib/cakephp.
 
@@ -26,25 +28,25 @@ more info about at [CakePHP ](cakephp.org)
 # Git install 
 ( pHKondo and submodule cakephp )
 
-git clone --recursive https://github.com/pHAlkaline/phkondo.git
+`git clone --recursive https://github.com/pHAlkaline/phkondo.git`
 
 or
 
-git clone https://github.com/pHAlkaline/phkondo.git
+`git clone https://github.com/pHAlkaline/phkondo.git`
 
-git submodule init
+`git submodule init`
 
-git submodule update
+`git submodule update`
 
 
 # Set Database
 Create a new MySQL database (`utf8_general_ci` collation), and run these two SQL dump files in given order:
 
-app/Config/Schema/phkondo.sql
+`app/Config/Schema/phkondo.sql`
 
-app/Config/Schema/phkondodata.sql
+`app/Config/Schema/phkondodata.sql`
 
-For database data translation edit app/Config/Schema/phkondodata.sql before install
+For database data translation edit `app/Config/Schema/phkondodata.sql` before install
 
 Edit `app/Config/database.php.install`, change the details for your database connection and save as `database.php`
 
