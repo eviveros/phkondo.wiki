@@ -12,7 +12,7 @@ MySQL user must have FULL privileges on the database. If you are unsure whether 
 # Manual install
 Upload the content to your server, Extract the archive.
 
-Goto app/ 
+Goto your pHKondo folder
 
 run: git submodule init, git submodule update
 
