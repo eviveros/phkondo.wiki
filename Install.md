@@ -15,8 +15,11 @@ Upload the content to your server, Extract the archive.
 Goto your pHKondo folder
 
 run: 
+
 `git submodule init`
+
 `git submodule update`
+
 
 or manualy install and configure the CakePHP 2.6 framework at lib/cakephp.
 
