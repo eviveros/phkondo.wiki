@@ -37,6 +37,8 @@ or
 
 `git clone https://github.com/pHAlkaline/phkondo.git`
 
+go to phkondo directory 
+
 `git submodule init`
 
 `git submodule update`
