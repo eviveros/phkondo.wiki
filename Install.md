@@ -1,6 +1,6 @@
 ##Pre-requisites
 
-To install pHKondo, a web server is required, Apache with “`mod_rewrite` or similar” and must have PHP 5.3 (or better) and MySQL 5.1 (or better) installed.
+To install pHKondo, a web server is required, Apache with `mod_rewrite` or similar” and must have PHP 5.3 (or better) and MySQL 5.1 (or better) installed.
 
 If you are unsure whether your server meets these requirements, please check with your host or webmaster before proceeding with the installation.
 
