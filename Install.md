@@ -5,36 +5,7 @@ To install pHKondo, a web server is required, Apache with “`mod_rewrite` or si
 If you are unsure whether your server meets these requirements, please check with your host or webmaster before proceeding with the installation.
 
 You will need one MySQL database with (`utf8_general_ci` collation) , a valid user, password and hostname handy during installation.
-
-MySQL user must have FULL privileges on the database. If you are unsure whether you have these details or if the user has sufficient permissions, please consult your host or database admin before proceeding.
-
  
-
-
-# Using Git
-( pHKondo and submodule cakephp )
-
-`git clone --recursive https://github.com/pHAlkaline/phkondo.git`
-
-or
-
-`git clone https://github.com/pHAlkaline/phkondo.git`
-
-go to phkondo directory 
-
-`git submodule init`
-
-`git submodule update`
-
-
-# Manual 
-Upload the content to your server, Extract the archive.
-
-Goto your pHKondo folder
-
-and manualy install and configure the CakePHP 2.6 framework at lib/cakephp.
-
-more info about at [CakePHP ](http://book.cakephp.org/2.0/en/installation.html)
 
 
 # Set Database
@@ -48,7 +19,22 @@ For database data translation edit `app/Config/Schema/phkondodata.sql` before in
 
 Edit `app/Config/database.php.install`, change the details for your database connection and save as `database.php`
 
+# Use Composer
 
-# Other and important
+You must install pHKondo using [Composer](https://getcomposer.org/)
 
-Change permitions to app/tmp folder and subfolders including files so tht phkondo are enable to Read and Write.
+Download Composer or update: 
+`composer self-update`
+
+Run:
+`php composer.phar create-project -s dev phalkaline/phkondo [phkondo_directory]`
+
+If Composer is installed globally, run:
+
+`composer create-project -s dev phalkaline/phkondo [phkondo_directory]`
+
+Change permitions in [phkondo_directory]/app/tmp folder and subfolders including files , enable Read and Write.
+
+Copy file [phkondo_directory]/app/Config/database.php.default to [phkondo_directory]/app/Config/database.php.
+
+Edit [phkondo_directory]/app/Config/database.php and config your database settings at $default. 
