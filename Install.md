@@ -8,17 +8,6 @@ You will need one MySQL database with (`utf8_general_ci` collation) , a valid us
  
 
 
-# Set Database
-Create a new MySQL database (`utf8_general_ci` collation), and run these two SQL dump files in given order:
-
-`app/Config/Schema/phkondo.sql`
-
-`app/Config/Schema/phkondodata.sql`
-
-For database data translation edit `app/Config/Schema/phkondodata.sql` before install
-
-Edit `app/Config/database.php.install`, change the details for your database connection and save as `database.php`
-
 # Use Composer
 
 You must install pHKondo using [Composer](https://getcomposer.org/)
@@ -35,6 +24,16 @@ If Composer is installed globally, run:
 
 Change permitions in [phkondo_directory]/app/tmp folder and subfolders including files , enable Read and Write.
 
-Copy file [phkondo_directory]/app/Config/database.php.default to [phkondo_directory]/app/Config/database.php.
 
-Edit [phkondo_directory]/app/Config/database.php and config your database settings at $default. 
+# Set Database
+Create a new MySQL database (`utf8_general_ci` collation), and run these two SQL dump files in given order:
+
+`[phkondo_directory]/app/Config/Schema/phkondo.sql`
+
+`[phkondo_directory]/app/Config/Schema/phkondodata.sql`
+
+For database data translation edit `[phkondo_directory]/app/Config/Schema/phkondodata.sql` before install
+
+Edit `[phkondo_directory]/app/Config/database.php.install`, change the details for your database connection and save as `database.php`.
+
+Config your database database connection settings at $default. 
