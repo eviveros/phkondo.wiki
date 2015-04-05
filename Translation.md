@@ -1,4 +1,4 @@
-## Translate 
+### Translate 
 
 The i18n features of pHKondo use po files as their translation source.
 This makes them easily to integrate with tools like poedit and other common translation tools.
