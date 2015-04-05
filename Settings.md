@@ -6,7 +6,7 @@ edit `[phkondo_directory]/app/Config/database.php` file for database settings.
 
 edit `[phkondo_directory]/app/Config/email.php` file for email settings.
 
-## pHKondo
+### pHKondo
 
 Edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file for some settings like language, date format, site maintenance and other.
 
