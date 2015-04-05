@@ -1,4 +1,4 @@
-### Translate 
+## Translate 
 
 The i18n features of pHKondo use po files as their translation source.
 This makes them easily to integrate with tools like poedit and other common translation tools.
@@ -13,14 +13,14 @@ Internationalization and localization are often abbreviated as i18n and l10n res
 
 pHKondo will look for your po files in the following locations:
 
-/app/Locale/<locale>/LC_MESSAGES/<domain>.po 
-/app/Plugin/<pluginame>/Locale/<locale>/LC_MESSAGES/<domain>.po 
+`[phkondo_directory]/app/Locale/<locale>/LC_MESSAGES/<domain>.po`
+`[phkondo_directory]/app/Plugin/<pluginame>/Locale/<locale>/LC_MESSAGES/<domain>.po`
 
 The default domain is ‘default’, therefore your locale folder would look something like this: 
 
-/app/Locale/eng/LC_MESSAGES/default.po (English)
-/app/Locale/fra/LC_MESSAGES/default.po (French)
-/app/Locale/por/LC_MESSAGES/default.po (Portuguese)
+`[phkondo_directory]/app/Locale/eng/LC_MESSAGES/default.po` (English)
+`[phkondo_directory]/app/Locale/fra/LC_MESSAGES/default.po` (French)
+`[phkondo_directory]/app/Locale/por/LC_MESSAGES/default.po` (Portuguese)
 
 So if you need to translate pHKondo just create these po files files for your language.
 
@@ -29,11 +29,11 @@ To create a po file for the first time for your language you should copy the ent
 
 Example → create Spanish this way: 
 
-copy /app/Locale/eng/ contents to /app/Locale/spa/.
+copy `[phkondo_directory]/app/Locale/eng/` contents to `[phkondo_directory]/app/Locale/spa/`.
 
-copy /app/Plugin/<pluginame>/Locale/eng/ contents to /app/Plugin/<pluginame>/Locale/spa/.
+copy `[phkondo_directory]/app/Plugin/<pluginame>/Locale/eng/` contents to `[phkondo_directory]/app/Plugin/<pluginame>/Locale/spa/`.
 
-Edit ..LC_MESSAGES/*.po files,
+Edit `LC_MESSAGES/*.po` files,
  
 translating only msgstr fields to your language
 
@@ -51,4 +51,4 @@ There are free tools such as PoEdit which make editing and updating your po file
 The three-character locale codes ( eng , por , spa ) conform to the ISO 639-2 standard.
 
 
-For database translation edit app/Config/Schema/phkondodata.sql before install
+For database translation edit `[phkondo_directory]/app/Config/Schema/phkondodata.sql` before install
