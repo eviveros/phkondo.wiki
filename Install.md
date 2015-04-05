@@ -38,6 +38,6 @@ Create a new MySQL database (`utf8_general_ci` collation), and run these two SQL
 
 For database data translation edit `[phkondo_directory]/app/Config/Schema/phkondodata.sql` before install
 
-Edit `[phkondo_directory]/app/Config/database.php.install`, change the details for your database connection and save as `database.php`.
+Edit `[phkondo_directory]/app/Config/database.php.default`, change the details for your database connection and save as `database.php`.
 
 Config your database database connection settings at $default. 
