@@ -20,6 +20,7 @@ Download Composer or update:
 `composer self-update`
 
 Run:
+
 `php composer.phar create-project -s dev phalkaline/phkondo [phkondo_directory]`
 
 If Composer is installed globally, run:
