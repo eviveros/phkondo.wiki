@@ -1,6 +1,6 @@
 ## No technical knowledge?
 
-For those who have no technical knowledge, I offer specialized services and all the necessary knowledge to put this software at your service.
+For those who have no technical knowledge, Contact [pHAlkaline](contact@phalkaline.eu), i offer specialized services and all the necessary knowledge to put this software at your service.
 
 ##Pre-requisites
 
