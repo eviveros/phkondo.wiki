@@ -2,7 +2,7 @@
 
 For those who have no technical knowledge, Contact [pHAlkaline](http://phalkaline.eu), i offer specialized services and all the necessary knowledge to put this software at your service.
 
-##Pre-requisites
+## Pre-requisites
 
 To install pHKondo, a web server is required, Apache with `mod_rewrite` or similar” and must have PHP 5.3 (or better) and MySQL 5.1 (or better) installed.
 
@@ -12,7 +12,7 @@ You will need one MySQL database with (`utf8_general_ci` collation) , a valid us
  
 
 
-# Use Composer
+## Use Composer
 
 You must install pHKondo using [Composer](https://getcomposer.org/)
 
@@ -30,7 +30,7 @@ If Composer is installed globally, run:
 Change permitions in [phkondo_directory]/app/tmp folder and subfolders including files , enable Read and Write.
 
 
-# Set Database
+## Set Database
 Create a new MySQL database (`utf8_general_ci` collation), and run these two SQL dump files in given order:
 
 `[phkondo_directory]/app/Config/Schema/phkondo.sql`
