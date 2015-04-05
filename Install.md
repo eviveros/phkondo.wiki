@@ -1,3 +1,7 @@
+## No technical knowledge?
+
+For those who have no technical knowledge, I offer specialized services and all the necessary knowledge to put this software at your service.
+
 ##Pre-requisites
 
 To install pHKondo, a web server is required, Apache with `mod_rewrite` or similar” and must have PHP 5.3 (or better) and MySQL 5.1 (or better) installed.
