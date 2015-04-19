@@ -2,13 +2,15 @@
 
 For those who have no technical knowledge, Contact [pHAlkaline](http://phalkaline.eu), i offer specialized services and all the necessary knowledge to put this software at your service.
 
-### Pre-requisites
-
-To install pHKondo, a web server is required, Apache with `mod_rewrite` or similar” and must have PHP 5.3 (or better) and MySQL 5.1 (or better) installed.
+### Requirements
+  * HTTP Server. For example: Apache. mod_rewrite is preferred, but by no means required.
+  * PHP 5.3 or higher.
+  * MySQL 5.1 or higher.
+  * All built-in drivers require PDO. You should make sure you have the correct PDO extensions installed.
 
 If you are unsure whether your server meets these requirements, please check with your host or webmaster before proceeding with the installation.
 
-You will need one MySQL database with (`utf8_general_ci` collation) , a valid user, password and hostname handy during installation.
+You will also need one MySQL database with (`utf8_general_ci` collation) and the valid user, password and hostname handy during installation.
  
 
 ### Use Composer
