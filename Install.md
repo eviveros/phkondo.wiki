@@ -9,8 +9,6 @@ For those who have no technical knowledge, Contact [pHAlkaline](http://phalkalin
   * All built-in drivers require PDO. You should make sure you have the correct PDO extensions installed.
 
 If you are unsure whether your server meets these requirements, please check with your host or webmaster before proceeding with the installation.
-
-You will also need one MySQL database with (`utf8_general_ci` collation) and the valid user, password and hostname handy during installation.
  
 
 ### Use Composer
