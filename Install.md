@@ -45,6 +45,8 @@ Edit `[phkondo_directory]/app/Config/core.php` file , search for Security.salt a
 
 Do the same with Security.cipherSeed but use only numbers
 
+[random generators](http://www.sethcardoza.com/tools/random-password-generator/)
+
 save core.php
 
 Edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change value to true
@@ -53,7 +55,7 @@ save bootstrap_phapp.php
 
 open your http://[YourAppURL]/users
 
-add or edit each user and change their default username and passwords
+add or edit each user and change username and passwords
 
 Edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change value to false
 
