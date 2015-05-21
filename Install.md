@@ -39,3 +39,26 @@ Create a new MySQL database (`utf8_general_ci` collation), and run these two SQL
 For database data translation edit `[phkondo_directory]/app/Config/Schema/phkondodata.sql` before install
 
 Edit `[phkondo_directory]/app/Config/database.php.default`, change the details for your database connection at $default and save as `database.php`. 
+
+### Secure
+Edit `[phkondo_directory]/app/Config/core.php` file , search for Security.salt and change some random characters.
+
+Do the same with Security.cipherSeed but use only numbers
+
+save core.php
+
+Edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change value to true
+
+save bootstrap_phapp.php
+
+open your http://[YourAppURL]/users
+
+add or edit each user and change their default username and passwords
+
+Edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change value to false
+
+save bootstrap_phapp.php 
+
+
+
+
