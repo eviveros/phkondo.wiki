@@ -24,7 +24,7 @@ Run:
 
 If Composer is installed globally, run:
 
-`composer create-project -s dev phalkaline/phkondo [phkondo_directory]`
+`composer create-project -s stable phalkaline/phkondo [phkondo_directory]`
 
 Change permitions in [phkondo_directory]/app/tmp folder and subfolders including files , enable Read and Write.
 
