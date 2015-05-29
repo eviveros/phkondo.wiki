@@ -5,6 +5,8 @@ For those who have no technical knowledge, Contact [pHAlkaline](http://phalkalin
 ### Requirements
   * HTTP Server. For example: Apache. mod_rewrite is preferred, but by no means required.
   * PHP 5.3 or higher.
+  * PHP Ext mcrypt.
+  * PHP Framework cakephp 2.6.*
   * MySQL 5.1 or higher.
   * All built-in drivers require PDO. You should make sure you have the correct PDO extensions installed.
 
