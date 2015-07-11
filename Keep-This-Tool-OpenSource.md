@@ -2,4 +2,4 @@ pHKondo is a complicated piece of software, and has always been released under a
 
 If you find pHKondo valuable, we would appreciate it if you would consider a donation Sponsor or Donate and help keep pHKondo OpenSource:
 
-[Donate HERE PLEASE , thank you](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=3XPHC4Z3YJW88)
+[Donate here, thank you](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=3XPHC4Z3YJW88)
