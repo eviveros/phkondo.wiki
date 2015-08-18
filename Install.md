@@ -12,13 +12,13 @@ For those who have no technical knowledge, Contact [pHAlkaline](http://phalkalin
 
 If you are unsure whether your server meets these requirements, please check with your host or webmaster before proceeding with the installation.
 
-## Downloaded .zip from GitHub or from pHKondo site 
+## Downloaded .zip from GitHub 
 
-download https://github.com/cakephp/cakephp/archive/2.7.2.zip and save it at `[phkondo_directory]/vendor/cakephp/` in directory with the same name 'cakephp' not 'cakephp-2.7.2'
+download https://github.com/cakephp/cakephp/archive/2.7.2.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
 
-it may be necessary to create `vendor/cakephp` directory
-
-`[phkondo_directory]/vendor/cakephp/cakephp` ( it must have 2 cakephp .. dont worry ) not `[phkondo_directory]/vendor/cakephp/cakephp-2.7.2`
+it may be necessary to create `vendor/cakephp`
+rename cakephp-2.7.2 to cakephp to became `[phkondo_directory]/vendor/cakephp/cakephp`  not `[phkondo_directory]/vendor/cakephp/cakephp-2.7.2` 
+( it must exist 2 cakephp directories, one inside other .. dont worry )
 
 Goto -> Set Database
 
@@ -95,5 +95,4 @@ add or edit each user and change username and passwords
 Edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change value to false
 
 save bootstrap_phapp.php 
-
 
