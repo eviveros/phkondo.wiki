@@ -16,6 +16,8 @@ If you are unsure whether your server meets these requirements, please check wit
 
 download https://github.com/cakephp/cakephp/archive/2.7.2.zip and save it at `[phkondo_directory]/vendor/cakephp/` in directory with the same name 'cakephp' not 'cakephp-2.7.2'
 
+it may be necessary to create `vendor/cakephp` directory
+
 `[phkondo_directory]/vendor/cakephp/cakephp` ( it must have 2 cakephp .. dont worry ) not `[phkondo_directory]/vendor/cakephp/cakephp-2.7.2`
 
 Goto -> Set Database
@@ -93,6 +95,5 @@ add or edit each user and change username and passwords
 Edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change value to false
 
 save bootstrap_phapp.php 
-
 
 
