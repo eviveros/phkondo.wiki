@@ -12,6 +12,10 @@ For those who have no technical knowledge, Contact [pHAlkaline](http://phalkalin
 
 If you are unsure whether your server meets these requirements, please check with your host or webmaster before proceeding with the installation.
 
+## Downloaded .zip from pHKondo
+
+Goto -> Set Database
+
 ## Downloaded .zip from GitHub 
 
 download https://github.com/cakephp/cakephp/archive/2.7.2.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
@@ -95,4 +99,3 @@ add or edit each user and change username and passwords
 Edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change value to false
 
 save bootstrap_phapp.php 
-
