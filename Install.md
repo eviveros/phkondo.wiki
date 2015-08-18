@@ -1,35 +1,66 @@
 ### No technical knowledge?
 
-For those who have no technical knowledge, Contact [pHAlkaline](http://phalkaline.eu), i offer specialized services and all the necessary knowledge to put this software at your service.
+For those who have no technical knowledge, Contact [pHAlkaline](http://phalkaline.eu), services and all the necessary knowledge to put this software at your service.
 
 ### Requirements
   * HTTP Server. For example: Apache. mod_rewrite is preferred, but by no means required.
   * PHP 5.3 or higher.
   * PHP Ext mcrypt.
-  * PHP Framework cakephp 2.6.*
+  * PHP Framework cakephp 2.7.*
   * MySQL 5.1 or higher.
   * All built-in drivers require PDO. You should make sure you have the correct PDO extensions installed.
 
 If you are unsure whether your server meets these requirements, please check with your host or webmaster before proceeding with the installation.
- 
 
-### Use Composer
+## Downloaded .zip from GitHub or from pHKondo site 
 
-You must install pHKondo using [Composer](https://getcomposer.org/)
+download https://github.com/cakephp/cakephp/archive/2.7.2.zip and save it at [pHKondo_directory]/vendor/cakephp/ in directory with the same name 'cakephp' not 'cakephp-2.7.2'
+
+[pHKondo_directory]/vendor/cakephp/cakephp ( it must have 2 cakephp .. dont worry ) not [pHKondo_directory]/vendor/cakephp/cakephp-2.7.2
+
+Goto -> Set Database
+
+
+## With Composer
+
+You can install pHKondo using [Composer](https://getcomposer.org/)
 
 Download Composer or update: 
 `composer self-update`
 
 Run:
 
-`php composer.phar create-project -s dev phalkaline/phkondo [phkondo_directory]`
+`php composer.phar create-project -s stable phalkaline/phkondo [phkondo_directory]`
 
 If Composer is installed globally, run:
 
 `composer create-project -s stable phalkaline/phkondo [phkondo_directory]`
 
-Change permitions in [phkondo_directory]/app/tmp folder and subfolders including files , enable Read and Write.
+Goto -> Set Database
 
+## With Git and Composer 
+
+Run:
+
+`git clone https://github.com/pHAlkaline/phkondo.git`
+
+`cd [phkondo directory] `
+
+`composer update`
+
+Goto -> Set Database
+
+## With Git
+
+Run:
+
+`git clone https://github.com/pHAlkaline/phkondo.git`
+
+`cd [phkondo directory] `
+
+`git clone -b 2.7.2 http://github.com/cakephp/cakephp.git vendor/cakephp/cakephp`
+
+Goto -> Set Database 
 
 ### Set Database
 Create a new MySQL database (`utf8_general_ci` collation), and run these two SQL dump files in given order:
