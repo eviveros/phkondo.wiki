@@ -16,7 +16,7 @@ Your default language is defined at
 
 `Configure::write('Config.language', 'eng');`
 
-Use 'eng' for English , 'por' for Portuguese, 'deu' for german , 'spa' for german ….
+Use 'eng' for English , 'por' for Portuguese, 'deu' for german , 'spa' for spanish ….
 
 **Time Zone**
 
