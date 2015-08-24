@@ -108,10 +108,12 @@ save bootstrap_phapp.php
 
 open your http://[YourAppURL]/users
 
-nothing appens or a black screen appear goto Troubleshooting And Debug section
+has errors or a blank screen appears goto Troubleshooting And Debug section
 
-everything ok add or edit each user and set passwords
+everything ok? start to add or edit each user and set passwords
 
-Edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change the value back to false
+after task done edit again `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change the value back to false
 
 save bootstrap_phapp.php 
+
+have fun!!
