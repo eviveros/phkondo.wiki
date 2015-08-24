@@ -24,10 +24,10 @@ Goto -> Set Database
 
 Extract zip file to your [phkondo_directory]
 
-download https://github.com/cakephp/cakephp/archive/2.7.2.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
+Download https://github.com/cakephp/cakephp/archive/2.7.2.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
 
-it may be necessary to create `vendor/cakephp`
-rename cakephp-2.7.2 to cakephp to became `[phkondo_directory]/vendor/cakephp/cakephp`  not `[phkondo_directory]/vendor/cakephp/cakephp-2.7.2` 
+It may be necessary to create `vendor/cakephp`
+Rename cakephp-2.7.2 to cakephp to became `[phkondo_directory]/vendor/cakephp/cakephp`  not `[phkondo_directory]/vendor/cakephp/cakephp-2.7.2` 
 ( it must exist 2 cakephp directories, one inside other .. dont worry )
 
 
@@ -100,20 +100,20 @@ Do the same with Security.cipherSeed but use only numbers
 
 [random generators](http://www.sethcardoza.com/tools/random-password-generator/)
 
-save core.php
+Save core.php
 
 Edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change value to true
 
-save bootstrap_phapp.php
+Save bootstrap_phapp.php
 
-open your http://[YourAppURL]/users
+Open your http://[YourAppURL]/users
 
-has errors or a blank screen appears goto Troubleshooting And Debug section
+Has errors or a blank screen appears goto Troubleshooting And Debug section
 
-everything ok? start to add or edit each user and set passwords
+Everything ok? start to add or edit each user and set passwords
 
-after task done edit again `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change the value back to false
+After done edit again `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change the value back to false
 
-save bootstrap_phapp.php 
+Save bootstrap_phapp.php 
 
-have fun!!
+Have fun!!
