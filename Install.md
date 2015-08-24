@@ -15,7 +15,9 @@ If you are unsure whether your server meets these requirements, please check wit
 ## Downloaded .zip from pHKondo
 
 Extract zip file to your [phkondo_directory]
+
 Set app/tmp directory to writable 
+
 Goto -> Set Database
 
 ## Downloaded .zip from GitHub 
@@ -30,6 +32,7 @@ rename cakephp-2.7.2 to cakephp to became `[phkondo_directory]/vendor/cakephp/ca
 
 
 Set app/tmp directory to writable 
+
 Goto -> Set Database
 
 
@@ -49,6 +52,7 @@ If Composer is installed globally, run:
 `composer create-project -s stable phalkaline/phkondo [phkondo_directory]`
 
 Set app/tmp directory to writable 
+
 Goto -> Set Database
 
 ## With Git and Composer 
@@ -62,6 +66,7 @@ Run:
 `composer update`
 
 Set app/tmp directory to writable
+
 Goto -> Set Database
 
 ## With Git
@@ -103,7 +108,9 @@ save bootstrap_phapp.php
 
 open your http://[YourAppURL]/users
 
-add or edit each user and set passwords
+nothing appens or a black screen appear goto Troubleshooting And Debug section
+
+everything ok add or edit each user and set passwords
 
 Edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Access.open and change the value back to false
 
