@@ -14,9 +14,13 @@ If you are unsure whether your server meets these requirements, please check wit
 
 ## Downloaded .zip from pHKondo
 
+Extract zip file to your [phkondo_directory]
+Set app/tmp directory to writable 
 Goto -> Set Database
 
 ## Downloaded .zip from GitHub 
+
+Extract zip file to your [phkondo_directory]
 
 download https://github.com/cakephp/cakephp/archive/2.7.2.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
 
@@ -24,6 +28,8 @@ it may be necessary to create `vendor/cakephp`
 rename cakephp-2.7.2 to cakephp to became `[phkondo_directory]/vendor/cakephp/cakephp`  not `[phkondo_directory]/vendor/cakephp/cakephp-2.7.2` 
 ( it must exist 2 cakephp directories, one inside other .. dont worry )
 
+
+Set app/tmp directory to writable 
 Goto -> Set Database
 
 
@@ -42,6 +48,7 @@ If Composer is installed globally, run:
 
 `composer create-project -s stable phalkaline/phkondo [phkondo_directory]`
 
+Set app/tmp directory to writable 
 Goto -> Set Database
 
 ## With Git and Composer 
@@ -54,6 +61,7 @@ Run:
 
 `composer update`
 
+Set app/tmp directory to writable
 Goto -> Set Database
 
 ## With Git
@@ -66,6 +74,7 @@ Run:
 
 `git clone -b 2.7.2 http://github.com/cakephp/cakephp.git vendor/cakephp/cakephp`
 
+Set app/tmp directory to writable
 Goto -> Set Database 
 
 ### Set Database
