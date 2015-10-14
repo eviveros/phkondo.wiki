@@ -18,3 +18,6 @@ Development Mode:
 `Configure::write('debug', 2)` : As in 1, but also with full debug messages and SQL output.
 
 Then errors should be displayed either in your web browser or in your server's error.log file. 
+
+
+* **Support, Questions, Suggestions, New Developments, Help use the Community Forum
