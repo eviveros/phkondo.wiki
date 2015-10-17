@@ -87,6 +87,8 @@ Create a new MySQL database (`utf8_general_ci` collation), and run these two SQL
 
 `[phkondo_directory]/app/Config/Schema/phkondo.sql`
 
+`[phkondo_directory]/app/Plugin/Feedback/Config/Schema/feedback.sql`
+
 `[phkondo_directory]/app/Config/Schema/phkondodata.sql`
 
 For database data translation edit `[phkondo_directory]/app/Config/Schema/phkondodata.sql` before install
