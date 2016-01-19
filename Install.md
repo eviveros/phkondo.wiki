@@ -5,7 +5,7 @@ For those who have no technical knowledge, Contact [pHAlkaline](http://phalkalin
 Free support at http://groups.google.com/group/phkondo
 
 ### Requirements
-  * HTTP Server. For example: Apache. mod_rewrite is preferred, but by no means required.
+  * HTTP Server with mod_rewrite or similar.
   * PHP 5.3 or higher.
   * PHP Ext mcrypt.
   * PHP Framework cakephp 2.7.*
