@@ -1,6 +1,8 @@
 ### No technical knowledge?
 
-For those who have no technical knowledge, Contact [pHAlkaline](http://phalkaline.eu), services and all the necessary knowledge to put this software at your service.
+For those who have no technical knowledge, Contact [pHAlkaline](http://phalkaline.eu), commercial services and all the necessary knowledge to put this software at your service.
+
+Free support at http://groups.google.com/group/phkondo
 
 ### Requirements
   * HTTP Server. For example: Apache. mod_rewrite is preferred, but by no means required.
