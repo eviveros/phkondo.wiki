@@ -2,7 +2,12 @@
 
 We can help install and configure pHKondo to your needs. Please contact about installation services.
 
+pHKondo e based on CakePHP 2 witch requires some configuration on your server for mod_rewrite
+
+http://book.cakephp.org/2.0/en/installation/url-rewriting.html
+
 Self-Help Troubleshooting.
+
 If you are looking for PHP Errors and Warnings, you can enable the “Debug” flags located in app/Config/core.php.
 
 edit `app/Config/core.php` at line - `Configure::write('debug', 0)`.
