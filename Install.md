@@ -110,7 +110,7 @@ Edit `[phkondo_directory]/app/Config/bootstrap_phapp.php` file , search for Acce
 
 Save bootstrap_phapp.php
 
-Open http://[YourAppURL]/users
+Open http://[pHKondoURL]/users
 
 Has errors or a blank screen appears goto Troubleshooting And Debug section
 
@@ -120,6 +120,6 @@ After done edit again `[phkondo_directory]/app/Config/bootstrap_phapp.php` file 
 
 Save bootstrap_phapp.php 
 
-Open http://[YourAppURL]/
+Open http://[pHKondoURL]/
 
 Have fun!!
