@@ -26,7 +26,7 @@ Goto -> Set Database
 
 Extract zip file to your [phkondo_directory]
 
-Download https://github.com/cakephp/cakephp/archive/2.7.10.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
+Download https://github.com/cakephp/cakephp/archive/2.8.2.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
 
 It may be necessary to create `vendor/cakephp`
 Rename cakephp-2.8.2 to cakephp to became `[phkondo_directory]/vendor/cakephp/cakephp`  not `[phkondo_directory]/vendor/cakephp/cakephp-2.8.2` 
