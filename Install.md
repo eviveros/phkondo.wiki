@@ -26,10 +26,10 @@ Goto -> Set Database
 
 Extract zip file to your [phkondo_directory]
 
-Download https://github.com/cakephp/cakephp/archive/2.8.2.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
+Download https://github.com/cakephp/cakephp/archive/2.8.3.zip and extract it at `[phkondo_directory]/vendor/cakephp/` 
 
 It may be necessary to create `vendor/cakephp`
-Rename cakephp-2.8.2 to cakephp to became `[phkondo_directory]/vendor/cakephp/cakephp`  not `[phkondo_directory]/vendor/cakephp/cakephp-2.8.2` 
+Rename cakephp-2.8.3 to cakephp to became `[phkondo_directory]/vendor/cakephp/cakephp`  not `[phkondo_directory]/vendor/cakephp/cakephp-2.8.3` 
 ( it must exist 2 cakephp directories, one inside other .. dont worry )
 
 
@@ -79,7 +79,7 @@ Run:
 
 `cd [phkondo directory] `
 
-`git clone -b 2.8.2 http://github.com/cakephp/cakephp.git vendor/cakephp/cakephp`
+`git clone -b 2.8.3 http://github.com/cakephp/cakephp.git vendor/cakephp/cakephp`
 
 Set [phkondo_directory]/app/tmp directory to writable
 Goto -> Set Database 
