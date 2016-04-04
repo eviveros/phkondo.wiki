@@ -2,5 +2,4 @@
 * If you find this software valuable and if you would consider a $$$ contribute to the open source pHAlkaline team, use this link bellow.
 * [$$$ Donate here, thank you](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=3XPHC4Z3YJW88)
 * You can also contribute with new features, enhancements or bug fixes, read CONTRIBUTING.md file.
-* Valuable contributions will have access to the complete/updated versions.
-  
+* Valuable contributions will have access to the complete/updated versions, priority and free support.
