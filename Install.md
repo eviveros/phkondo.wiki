@@ -8,7 +8,6 @@ Free support at http://groups.google.com/group/phkondo
   * HTTP Server with mod_rewrite or similar.
   * PHP 5.3 or higher.
   * PHP Ext mcrypt.
-  * PHP Framework cakephp 2.8.*
   * MySQL 5.1 or higher.
   * All built-in drivers require PDO. You should make sure you have the correct PDO extensions installed.
 
