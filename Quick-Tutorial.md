@@ -11,4 +11,4 @@ https://raw.githubusercontent.com/pHAlkaline/phkondo/master/Quick-User-Guide-pHK
 
 FINAL NOTE:
 
-If you are looking for features pHKondo may not have available and you wish to acquire, feel free to contact us at contact@phalkaline.eu
+If you are looking for features pHKondo may not have available and you wish to acquire, feel free to contact us at contact@phalkaline.net
